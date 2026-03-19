@@ -1,0 +1,1752 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PremiumAfbouw | Afbouw, Renovatie & Interieurafwerking</title>
+  <meta name="description" content="PremiumAfbouw uit Hoogvliet staat voor hoogwaardige afbouw, renovatie en interieurafwerking. Strakke oplevering, nette communicatie en vakwerk van vloer tot plafond." />
+  <meta name="theme-color" content="#0f1013" />
+
+  <meta property="og:title" content="PremiumAfbouw | Afbouw, Renovatie & Interieurafwerking" />
+  <meta property="og:description" content="Professionele afbouw en renovatie in Hoogvliet en omgeving. Premium uitstraling, strakke afwerking en betrouwbaar vakwerk." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/431572312_122137444856090700_8182223310910849073_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=6-G03hicHCIQ7kNvwGLSSWS&_nc_oc=AdpLHhYOz50F2LfZqHcWd2ZkD5zutxSg_0ZXIvEQS9zzn9ozc1_lJgfqmv8lnw8ewN0&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=zbIaoqdLr7jtN9Dh4-bh2A&_nc_ss=8&oh=00_AfzoH8qowWBa_9wdo2UU4aX-DfQYgkLdCEdCG99TNuVGvw&oe=69C21E6E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root{
+      --bg:#0a0b0e;
+      --bg-2:#101216;
+      --bg-3:#141820;
+      --panel:#13161c;
+      --panel-2:#191d24;
+      --line:rgba(255,255,255,.08);
+      --line-strong:rgba(255,255,255,.14);
+      --white:#ffffff;
+      --text:#edf1f7;
+      --muted:#a7b0c0;
+      --muted-2:#8d96a8;
+      --gold:#d9b36a;
+      --gold-2:#f0d39a;
+      --gold-soft:rgba(217,179,106,.16);
+      --radius:28px;
+      --radius-sm:18px;
+      --shadow:0 28px 70px rgba(0,0,0,.38);
+      --container:1280px;
+      --header-h:88px;
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Inter',sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(circle at 15% 0%, rgba(217,179,106,.12), transparent 28%),
+        radial-gradient(circle at 85% 10%, rgba(217,179,106,.08), transparent 22%),
+        linear-gradient(180deg, #08090c 0%, #0d1015 55%, #090b0f 100%);
+      overflow-x:hidden;
+    }
+
+    img{
+      display:block;
+      max-width:100%;
+    }
+
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+
+    .container{
+      width:min(var(--container), calc(100% - 32px));
+      margin:0 auto;
+    }
+
+    .section{
+      position:relative;
+      padding:110px 0;
+    }
+
+    .section-head{
+      max-width:820px;
+      margin-bottom:54px;
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:12px;
+      font-size:13px;
+      font-weight:800;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      color:var(--gold-2);
+      margin-bottom:18px;
+    }
+
+    .eyebrow::before{
+      content:"";
+      width:34px;
+      height:1px;
+      background:linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    h1,h2,h3,h4{
+      letter-spacing:-.03em;
+      line-height:1.03;
+    }
+
+    h1{
+      font-family:'Cormorant Garamond', serif;
+      font-size:clamp(52px, 8vw, 96px);
+      font-weight:700;
+      line-height:.97;
+    }
+
+    h2{
+      font-family:'Cormorant Garamond', serif;
+      font-size:clamp(36px, 5vw, 62px);
+      font-weight:700;
+      line-height:1;
+    }
+
+    h3{
+      font-size:clamp(22px, 2.8vw, 28px);
+      font-weight:800;
+    }
+
+    p{
+      color:var(--muted);
+      line-height:1.8;
+      font-size:16px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-height:58px;
+      padding:0 28px;
+      border-radius:999px;
+      border:1px solid transparent;
+      font-weight:700;
+      transition:.28s ease;
+      cursor:pointer;
+      white-space:nowrap;
+    }
+
+    .btn-primary{
+      color:#111;
+      background:linear-gradient(135deg, var(--gold-2), var(--gold));
+      box-shadow:0 18px 45px rgba(217,179,106,.22);
+    }
+
+    .btn-primary:hover{
+      transform:translateY(-2px);
+      box-shadow:0 26px 55px rgba(217,179,106,.28);
+    }
+
+    .btn-secondary{
+      color:var(--white);
+      background:rgba(255,255,255,.03);
+      border-color:rgba(255,255,255,.12);
+      backdrop-filter:blur(10px);
+    }
+
+    .btn-secondary:hover{
+      background:rgba(255,255,255,.06);
+      transform:translateY(-2px);
+    }
+
+    .header{
+      position:fixed;
+      inset:0 0 auto 0;
+      height:var(--header-h);
+      z-index:1000;
+      background:rgba(8,10,14,.26);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid transparent;
+      transition:.25s ease;
+    }
+
+    .header.scrolled{
+      background:rgba(8,10,14,.84);
+      border-bottom-color:var(--line);
+      box-shadow:0 16px 50px rgba(0,0,0,.25);
+    }
+
+    .header-inner{
+      height:100%;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:16px;
+      min-width:0;
+    }
+
+    .brand-mark{
+      width:74px;
+      height:74px;
+      border-radius:20px;
+      background:linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.1);
+      box-shadow:var(--shadow);
+      padding:10px;
+      flex-shrink:0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .brand-mark img{
+      width:100%;
+      height:100%;
+      object-fit:contain;
+      filter:drop-shadow(0 10px 18px rgba(0,0,0,.18));
+    }
+
+    .brand-text{
+      min-width:0;
+    }
+
+    .brand-text strong{
+      display:block;
+      color:var(--white);
+      font-weight:800;
+      font-size:17px;
+      letter-spacing:-.02em;
+      white-space:nowrap;
+      overflow:hidden;
+      text-overflow:ellipsis;
+    }
+
+    .brand-text span{
+      display:block;
+      margin-top:4px;
+      color:var(--muted);
+      font-size:12px;
+      white-space:nowrap;
+      overflow:hidden;
+      text-overflow:ellipsis;
+    }
+
+    .nav{
+      display:flex;
+      align-items:center;
+      gap:26px;
+    }
+
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap:24px;
+    }
+
+    .nav-links a{
+      color:var(--text);
+      font-size:14px;
+      font-weight:600;
+      opacity:.92;
+      transition:.2s ease;
+    }
+
+    .nav-links a:hover{
+      color:var(--gold-2);
+      opacity:1;
+    }
+
+    .nav-cta{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+
+    .menu-toggle{
+      display:none;
+      width:52px;
+      height:52px;
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.1);
+      background:rgba(255,255,255,.04);
+      cursor:pointer;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+      gap:5px;
+    }
+
+    .menu-toggle span{
+      width:22px;
+      height:2px;
+      background:var(--white);
+      border-radius:2px;
+      transition:.25s ease;
+    }
+
+    .hero{
+      position:relative;
+      min-height:100vh;
+      padding-top:calc(var(--header-h) + 44px);
+      overflow:hidden;
+      display:flex;
+      align-items:center;
+    }
+
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      z-index:-3;
+      background:
+        linear-gradient(90deg, rgba(5,6,9,.92) 0%, rgba(5,6,9,.82) 38%, rgba(5,6,9,.35) 100%),
+        url('https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/615537745_122230303502090700_551352173842759759_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_ohc=9LpYBteTOugQ7kNvwHNRIi0&_nc_oc=AdqhWFsDzDX7eQouPHO2ugjIVdKCBvJ9l6oXrOjsC33wCgSIYSDJhOvM_HTAhZVTQz0&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=rWMMf1RDIDhNi0LFN2oitA&_nc_ss=8&oh=00_AfwsEhxjF-mUXGFcFoNWYUL1vTj3vySWRjQkN8RF04U38Q&oe=69C218B1') center center / cover no-repeat;
+      transform:scale(1.03);
+    }
+
+    .hero::after{
+      content:"";
+      position:absolute;
+      width:520px;
+      height:520px;
+      right:-120px;
+      top:80px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(217,179,106,.16), transparent 68%);
+      filter:blur(12px);
+      z-index:-2;
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.05fr .95fr;
+      gap:34px;
+      align-items:end;
+    }
+
+    .hero-copy{
+      max-width:760px;
+    }
+
+    .hero-badge{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      flex-wrap:wrap;
+      padding:11px 16px;
+      border-radius:999px;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.12);
+      font-size:13px;
+      font-weight:700;
+      color:var(--white);
+      margin-bottom:26px;
+      backdrop-filter:blur(12px);
+    }
+
+    .hero-title{
+      margin-bottom:22px;
+      max-width:900px;
+    }
+
+    .hero-title .gold{
+      color:var(--gold-2);
+      text-shadow:0 0 26px rgba(217,179,106,.16);
+    }
+
+    .hero-text{
+      max-width:690px;
+      font-size:18px;
+      color:#d9e0eb;
+      margin-bottom:34px;
+    }
+
+    .hero-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:16px;
+      margin-bottom:34px;
+    }
+
+    .hero-stats{
+      display:grid;
+      grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:16px;
+      max-width:900px;
+    }
+
+    .stat{
+      padding:20px 18px;
+      border-radius:22px;
+      background:linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.1);
+      backdrop-filter:blur(14px);
+      box-shadow:var(--shadow);
+    }
+
+    .stat strong{
+      display:block;
+      color:var(--white);
+      font-size:30px;
+      font-weight:900;
+      margin-bottom:6px;
+      line-height:1;
+    }
+
+    .stat span{
+      display:block;
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.45;
+    }
+
+    .hero-showcase{
+      width:min(100%, 560px);
+      justify-self:end;
+      padding:22px;
+      border-radius:32px;
+      background:
+        linear-gradient(180deg, rgba(24,27,33,.9), rgba(14,17,22,.94));
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow);
+      backdrop-filter:blur(12px);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero-showcase::before{
+      content:"";
+      position:absolute;
+      inset:0 0 auto 0;
+      height:2px;
+      background:linear-gradient(90deg, var(--gold), transparent 72%);
+      opacity:.9;
+    }
+
+    .showcase-top{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:18px;
+    }
+
+    .showcase-top span{
+      font-size:13px;
+      color:var(--muted);
+      font-weight:600;
+    }
+
+    .showcase-top strong{
+      font-size:15px;
+      color:var(--white);
+      font-weight:800;
+    }
+
+    .showcase-image{
+      border-radius:24px;
+      overflow:hidden;
+      aspect-ratio: 4 / 4.6;
+      margin-bottom:18px;
+      border:1px solid rgba(255,255,255,.08);
+      position:relative;
+    }
+
+    .showcase-image::after{
+      content:"";
+      position:absolute;
+      inset:auto 0 0 0;
+      height:44%;
+      background:linear-gradient(to top, rgba(5,7,10,.76), transparent);
+    }
+
+    .showcase-image img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .showcase-grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:14px;
+    }
+
+    .mini-card{
+      padding:16px;
+      border-radius:18px;
+      background:rgba(255,255,255,.035);
+      border:1px solid rgba(255,255,255,.07);
+    }
+
+    .mini-card strong{
+      display:block;
+      font-size:15px;
+      color:var(--white);
+      margin-bottom:6px;
+    }
+
+    .mini-card span{
+      display:block;
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.45;
+    }
+
+    .about-grid{
+      display:grid;
+      grid-template-columns:.96fr 1.04fr;
+      gap:36px;
+      align-items:center;
+    }
+
+    .about-visual{
+      min-height:690px;
+      position:relative;
+    }
+
+    .about-main{
+      position:absolute;
+      inset:0 90px 70px 0;
+      border-radius:32px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow);
+    }
+
+    .about-main img,
+    .about-float img,
+    .about-card-logo img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .about-float{
+      position:absolute;
+      right:0;
+      bottom:0;
+      width:250px;
+      height:300px;
+      border-radius:26px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow);
+    }
+
+    .about-card-logo{
+      position:absolute;
+      left:22px;
+      bottom:22px;
+      width:200px;
+      height:150px;
+      border-radius:24px;
+      background:#fff;
+      padding:18px;
+      border:1px solid rgba(255,255,255,.12);
+      box-shadow:0 18px 50px rgba(0,0,0,.28);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .about-content p + p{
+      margin-top:16px;
+    }
+
+    .quality-grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:16px;
+      margin-top:30px;
+    }
+
+    .quality-card{
+      padding:22px;
+      border-radius:22px;
+      background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.025));
+      border:1px solid rgba(255,255,255,.08);
+    }
+
+    .quality-card strong{
+      display:block;
+      color:var(--white);
+      margin-bottom:8px;
+      font-weight:800;
+      font-size:16px;
+    }
+
+    .quality-card span{
+      display:block;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.65;
+    }
+
+    .services-grid{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:20px;
+    }
+
+    .service-card{
+      position:relative;
+      padding:28px;
+      border-radius:30px;
+      overflow:hidden;
+      background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.08);
+      transition:.28s ease;
+    }
+
+    .service-card::before{
+      content:"";
+      position:absolute;
+      inset:0 auto auto 0;
+      width:100%;
+      height:3px;
+      background:linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    .service-card:hover{
+      transform:translateY(-6px);
+      border-color:rgba(217,179,106,.24);
+      box-shadow:0 24px 70px rgba(0,0,0,.22);
+    }
+
+    .service-icon{
+      width:58px;
+      height:58px;
+      border-radius:18px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      margin-bottom:18px;
+      background:linear-gradient(135deg, rgba(217,179,106,.18), rgba(255,255,255,.04));
+      border:1px solid rgba(217,179,106,.18);
+      color:var(--gold-2);
+      font-weight:900;
+      font-size:22px;
+    }
+
+    .service-card h3{
+      margin-bottom:12px;
+    }
+
+    .service-card p{
+      font-size:15px;
+      margin-bottom:16px;
+    }
+
+    .service-card ul{
+      list-style:none;
+      display:grid;
+      gap:10px;
+    }
+
+    .service-card li{
+      position:relative;
+      padding-left:18px;
+      color:var(--text);
+      font-size:14px;
+      line-height:1.55;
+    }
+
+    .service-card li::before{
+      content:"";
+      position:absolute;
+      left:0;
+      top:9px;
+      width:6px;
+      height:6px;
+      border-radius:50%;
+      background:var(--gold);
+      box-shadow:0 0 0 4px rgba(217,179,106,.08);
+    }
+
+    .lux-strip{
+      border-top:1px solid var(--line);
+      border-bottom:1px solid var(--line);
+      background:linear-gradient(90deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+      overflow:hidden;
+    }
+
+    .lux-marquee{
+      display:flex;
+      gap:42px;
+      padding:18px 0;
+      white-space:nowrap;
+      animation:marquee 24s linear infinite;
+      color:var(--gold-2);
+      font-weight:700;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+      font-size:13px;
+    }
+
+    @keyframes marquee{
+      from{transform:translateX(0);}
+      to{transform:translateX(-50%);}
+    }
+
+    .process-grid{
+      display:grid;
+      grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:18px;
+    }
+
+    .step{
+      padding:28px 24px;
+      border-radius:28px;
+      background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.08);
+      min-height:248px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .step::after{
+      content:"";
+      position:absolute;
+      right:-10px;
+      bottom:-10px;
+      width:120px;
+      height:120px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(217,179,106,.12), transparent 72%);
+    }
+
+    .step-number{
+      width:56px;
+      height:56px;
+      border-radius:18px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(135deg, var(--gold-2), var(--gold));
+      color:#111;
+      font-size:22px;
+      font-weight:900;
+      margin-bottom:22px;
+      position:relative;
+      z-index:1;
+    }
+
+    .step h3{
+      margin-bottom:12px;
+      position:relative;
+      z-index:1;
+    }
+
+    .portfolio-grid{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:18px;
+    }
+
+    .portfolio-item{
+      position:relative;
+      aspect-ratio:1/1.06;
+      border-radius:30px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow);
+      background:#0d1015;
+      cursor:pointer;
+    }
+
+    .portfolio-item img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform .55s ease;
+    }
+
+    .portfolio-item:hover img{
+      transform:scale(1.08);
+    }
+
+    .portfolio-overlay{
+      position:absolute;
+      inset:auto 0 0 0;
+      padding:24px;
+      background:linear-gradient(to top, rgba(5,7,10,.9), rgba(5,7,10,.08));
+    }
+
+    .portfolio-overlay strong{
+      display:block;
+      font-size:21px;
+      color:var(--white);
+      font-weight:800;
+      margin-bottom:6px;
+    }
+
+    .portfolio-overlay span{
+      display:block;
+      color:#dce3ef;
+      font-size:14px;
+    }
+
+    .why-grid{
+      display:grid;
+      grid-template-columns:1.08fr .92fr;
+      gap:24px;
+      align-items:stretch;
+    }
+
+    .why-card,
+    .contact-card{
+      padding:34px;
+      border-radius:32px;
+      background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow);
+    }
+
+    .why-points{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:16px;
+      margin-top:28px;
+    }
+
+    .why-point{
+      padding:18px;
+      border-radius:20px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.06);
+    }
+
+    .why-point strong{
+      display:block;
+      color:var(--white);
+      margin-bottom:6px;
+      font-size:15px;
+    }
+
+    .why-point span{
+      display:block;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.6;
+    }
+
+    .contact-list{
+      list-style:none;
+      display:grid;
+      gap:14px;
+      margin:24px 0 28px;
+    }
+
+    .contact-list li{
+      display:flex;
+      align-items:flex-start;
+      gap:14px;
+      padding:16px 18px;
+      border-radius:18px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.06);
+    }
+
+    .contact-icon{
+      width:44px;
+      height:44px;
+      border-radius:14px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:rgba(217,179,106,.12);
+      color:var(--gold-2);
+      flex-shrink:0;
+      font-weight:900;
+      font-size:18px;
+    }
+
+    .contact-list strong{
+      display:block;
+      color:var(--white);
+      font-size:15px;
+      margin-bottom:4px;
+    }
+
+    .contact-list a,
+    .contact-list span{
+      display:block;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.55;
+      word-break:break-word;
+    }
+
+    .cta-band{
+      margin-top:28px;
+      padding:38px;
+      border-radius:34px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:24px;
+      align-items:center;
+      justify-content:space-between;
+      background:
+        linear-gradient(135deg, rgba(217,179,106,.18), rgba(255,255,255,.03)),
+        linear-gradient(180deg, rgba(22,25,32,.96), rgba(10,12,16,.96));
+      border:1px solid rgba(217,179,106,.18);
+      box-shadow:var(--shadow);
+    }
+
+    .cta-band h3{
+      max-width:760px;
+    }
+
+    .footer{
+      padding:34px 0 48px;
+      border-top:1px solid var(--line);
+      margin-top:100px;
+    }
+
+    .footer-inner{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+    }
+
+    .footer p{
+      font-size:14px;
+    }
+
+    .floating-actions{
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      z-index:999;
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+
+    .floating-btn{
+      width:62px;
+      height:62px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#fff;
+      box-shadow:0 20px 45px rgba(0,0,0,.3);
+      font-size:24px;
+      transition:.25s ease;
+    }
+
+    .floating-btn:hover{
+      transform:translateY(-4px) scale(1.04);
+    }
+
+    .floating-wa{
+      background:linear-gradient(135deg, #25d366, #128c7e);
+    }
+
+    .floating-mail{
+      background:linear-gradient(135deg, #d9b36a, #a98034);
+      color:#111;
+      font-weight:900;
+    }
+
+    .reveal{
+      opacity:0;
+      transform:translateY(32px);
+      transition:opacity .75s ease, transform .75s ease;
+    }
+
+    .reveal.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    .lightbox{
+      position:fixed;
+      inset:0;
+      background:rgba(4,6,9,.92);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+      z-index:2000;
+      opacity:0;
+      pointer-events:none;
+      transition:.25s ease;
+    }
+
+    .lightbox.active{
+      opacity:1;
+      pointer-events:auto;
+    }
+
+    .lightbox-inner{
+      position:relative;
+      width:min(1120px, 100%);
+      max-height:90vh;
+    }
+
+    .lightbox img{
+      width:100%;
+      max-height:90vh;
+      object-fit:contain;
+      border-radius:24px;
+      border:1px solid rgba(255,255,255,.1);
+      box-shadow:0 30px 80px rgba(0,0,0,.35);
+    }
+
+    .lightbox-close{
+      position:absolute;
+      top:-16px;
+      right:-8px;
+      width:50px;
+      height:50px;
+      border:none;
+      border-radius:50%;
+      cursor:pointer;
+      background:#fff;
+      color:#111;
+      font-size:22px;
+      font-weight:900;
+      box-shadow:0 12px 35px rgba(0,0,0,.25);
+    }
+
+    @media (max-width: 1150px){
+      .hero-grid,
+      .about-grid,
+      .why-grid{
+        grid-template-columns:1fr;
+      }
+
+      .hero-showcase{
+        justify-self:start;
+        width:100%;
+        max-width:620px;
+      }
+
+      .hero-stats{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+      }
+
+      .services-grid,
+      .portfolio-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+      }
+
+      .process-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+      }
+    }
+
+    @media (max-width: 900px){
+      .nav{
+        position:fixed;
+        top:calc(var(--header-h) + 8px);
+        left:16px;
+        right:16px;
+        padding:18px;
+        border-radius:24px;
+        background:rgba(9,11,15,.96);
+        border:1px solid rgba(255,255,255,.08);
+        box-shadow:var(--shadow);
+        flex-direction:column;
+        align-items:stretch;
+        gap:18px;
+        opacity:0;
+        visibility:hidden;
+        pointer-events:none;
+        transform:translateY(-10px);
+        transition:.25s ease;
+      }
+
+      .nav.open{
+        opacity:1;
+        visibility:visible;
+        pointer-events:auto;
+        transform:translateY(0);
+      }
+
+      .nav-links,
+      .nav-cta{
+        flex-direction:column;
+        align-items:stretch;
+        gap:12px;
+      }
+
+      .nav-links a{
+        padding:14px 16px;
+        border-radius:16px;
+        background:rgba(255,255,255,.03);
+        border:1px solid rgba(255,255,255,.05);
+      }
+
+      .menu-toggle{
+        display:flex;
+      }
+
+      .quality-grid,
+      .why-points,
+      .services-grid,
+      .portfolio-grid,
+      .process-grid{
+        grid-template-columns:1fr;
+      }
+
+      .about-visual{
+        min-height:540px;
+      }
+
+      .about-main{
+        inset:0 48px 46px 0;
+      }
+
+      .about-float{
+        width:200px;
+        height:240px;
+      }
+    }
+
+    @media (max-width: 640px){
+      :root{
+        --header-h:80px;
+      }
+
+      .container{
+        width:min(var(--container), calc(100% - 24px));
+      }
+
+      .section{
+        padding:82px 0;
+      }
+
+      .brand-mark{
+        width:60px;
+        height:60px;
+        border-radius:18px;
+      }
+
+      .hero{
+        min-height:auto;
+        padding-top:calc(var(--header-h) + 28px);
+        padding-bottom:40px;
+      }
+
+      .hero-text{
+        font-size:16px;
+      }
+
+      .hero-actions{
+        flex-direction:column;
+        align-items:stretch;
+      }
+
+      .hero-stats{
+        grid-template-columns:1fr;
+      }
+
+      .showcase-grid{
+        grid-template-columns:1fr;
+      }
+
+      .about-visual{
+        min-height:420px;
+      }
+
+      .about-main{
+        inset:0 20px 28px 0;
+        border-radius:24px;
+      }
+
+      .about-float{
+        width:140px;
+        height:170px;
+        border-radius:18px;
+      }
+
+      .about-card-logo{
+        width:140px;
+        height:105px;
+        padding:12px;
+        border-radius:18px;
+        left:14px;
+        bottom:14px;
+      }
+
+      .why-card,
+      .contact-card,
+      .cta-band{
+        padding:24px;
+      }
+
+      .footer-inner{
+        flex-direction:column;
+        align-items:flex-start;
+      }
+
+      .floating-actions{
+        right:14px;
+        bottom:14px;
+      }
+
+      .floating-btn{
+        width:56px;
+        height:56px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="PremiumAfbouw">
+        <div class="brand-mark">
+          <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/431572312_122137444856090700_8182223310910849073_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=6-G03hicHCIQ7kNvwGLSSWS&_nc_oc=AdpLHhYOz50F2LfZqHcWd2ZkD5zutxSg_0ZXIvEQS9zzn9ozc1_lJgfqmv8lnw8ewN0&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=zbIaoqdLr7jtN9Dh4-bh2A&_nc_ss=8&oh=00_AfzoH8qowWBa_9wdo2UU4aX-DfQYgkLdCEdCG99TNuVGvw&oe=69C21E6E" alt="PremiumAfbouw logo" />
+        </div>
+        <div class="brand-text">
+          <strong>PremiumAfbouw</strong>
+          <span>Afbouw, renovatie & interieurafwerking</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <div class="nav-links">
+          <a href="#over-ons">Over ons</a>
+          <a href="#diensten">Diensten</a>
+          <a href="#werkwijze">Werkwijze</a>
+          <a href="#projecten">Projecten</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-cta">
+          <a class="btn btn-secondary" href="mailto:remont.fach@gmail.com">E-mail</a>
+          <a class="btn btn-primary" href="tel:+31619144413">Bel direct</a>
+        </div>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu openen">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="hero-badge">Premium afbouw • Hoogwaardige renovatie • Hoogvliet & omgeving</div>
+          <h1 class="hero-title">
+            Strakke <span class="gold">afwerking</span> met een premium uitstraling, van vloer tot plafond.
+          </h1>
+          <p class="hero-text">
+            PremiumAfbouw staat voor hoogwaardige interieurafwerking, renovatie en afbouw met oog voor detail, luxe uitstraling en een verzorgde oplevering. Voor klanten die geen half werk willen, maar een resultaat dat direct vertrouwen, klasse en kwaliteit uitstraalt.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/31619144413" target="_blank" rel="noopener">WhatsApp ons</a>
+            <a class="btn btn-secondary" href="#projecten">Bekijk projecten</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>Premium</strong>
+              <span>afwerking met focus op detail, symmetrie en nette oplevering</span>
+            </div>
+            <div class="stat">
+              <strong>Interieur</strong>
+              <span>wanden, plafonds, vloeren, schilderwerk en totaalafwerking</span>
+            </div>
+            <div class="stat">
+              <strong>Direct</strong>
+              <span>snel bereikbaar via telefoon, WhatsApp en e-mail</span>
+            </div>
+            <div class="stat">
+              <strong>NL</strong>
+              <span>Hondsdraf 18, Hoogvliet, Netherlands</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase reveal">
+          <div class="showcase-top">
+            <span>Signature project uitstraling</span>
+            <strong>PremiumAfbouw</strong>
+          </div>
+
+          <div class="showcase-image">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/616147246_122230303742090700_5848605224262798815_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_ohc=ydP-ItQD4wwQ7kNvwFAiH4o&_nc_oc=AdoeBbo08YSgIIYOdawIfpUpzfu-9ES313EaA8gG6XiruufcUlnc63-bWKrwnJq8xZU&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=2Ilzkrq3g0sooiI_q0IJ4g&_nc_ss=8&oh=00_AfxinLOyYeIJYkPRFw1sy269Lazz-SkhFzRXpQ62APXNWQ&oe=69C21973" alt="Premium interieurafwerking door PremiumAfbouw" />
+          </div>
+
+          <div class="showcase-grid">
+            <div class="mini-card">
+              <strong>Luxe uitstraling</strong>
+              <span>Projecten met een verzorgde, moderne en hoogwaardige finish.</span>
+            </div>
+            <div class="mini-card">
+              <strong>Oog voor detail</strong>
+              <span>Strakke lijnen, nette aansluitingen en een resultaat dat direct opvalt.</span>
+            </div>
+            <div class="mini-card">
+              <strong>Complete afbouw</strong>
+              <span>Van voorbereidend werk tot de laatste afwerkingslaag in één stijlvol geheel.</span>
+            </div>
+            <div class="mini-card">
+              <strong>Betrouwbare service</strong>
+              <span>Duidelijke communicatie, nette uitvoering en serieus vakmanschap.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="lux-strip">
+      <div class="lux-marquee">
+        <span>premium afbouw</span>
+        <span>strakke renovatie</span>
+        <span>interieurafwerking</span>
+        <span>hoogwaardige details</span>
+        <span>moderne uitstraling</span>
+        <span>nette oplevering</span>
+        <span>premium afbouw</span>
+        <span>strakke renovatie</span>
+        <span>interieurafwerking</span>
+        <span>hoogwaardige details</span>
+        <span>moderne uitstraling</span>
+        <span>nette oplevering</span>
+      </div>
+    </div>
+
+    <section class="section" id="over-ons">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-main">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/541427693_122214893246090700_5698394807303113830_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_ohc=2Ygn0jOdVF8Q7kNvwE3wdzh&_nc_oc=Adp-Mxlh6GMpEfV9JAPvqAsNl85tZ6-gtFd8RnXq22KUJN_BsOfojVjh3X_qpI8zYSw&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=N4mVPkmJG38ZtFzNziIWtQ&_nc_ss=8&oh=00_AfwtBLIqqi7Fp2K0cOBm1dL3sichuq4Qwitrjq_01mshpA&oe=69C1F531" alt="Afbouw project PremiumAfbouw" />
+          </div>
+          <div class="about-float">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/541736415_122214894566090700_4285812526966356378_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_ohc=i65tHKOqgMcQ7kNvwGZP_pC&_nc_oc=AdquuD-bvXHPD5v-n1owg-M4UpHlEdxxm2Am5HxkOGKPAuKQAMSah-0DVw3Eu7Ui_nw&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=t1NutYWuO5LGXltAYIUgmg&_nc_ss=8&oh=00_AfwaQUwq8iRAnszkdhJAionVWDobHXqwoth-iWblC7QZCQ&oe=69C21348" alt="Interieurafwerking PremiumAfbouw" />
+          </div>
+          <div class="about-card-logo">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/431572312_122137444856090700_8182223310910849073_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=6-G03hicHCIQ7kNvwGLSSWS&_nc_oc=AdpLHhYOz50F2LfZqHcWd2ZkD5zutxSg_0ZXIvEQS9zzn9ozc1_lJgfqmv8lnw8ewN0&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=zbIaoqdLr7jtN9Dh4-bh2A&_nc_ss=8&oh=00_AfzoH8qowWBa_9wdo2UU4aX-DfQYgkLdCEdCG99TNuVGvw&oe=69C21E6E" alt="PremiumAfbouw logo" />
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <div class="section-head">
+            <div class="eyebrow">Over ons</div>
+            <h2>Vakwerk in afbouw dat klasse, rust en kwaliteit uitstraalt.</h2>
+          </div>
+
+          <p>
+            PremiumAfbouw richt zich op afbouw, renovatie en hoogwaardige interieurafwerking voor klanten die waarde hechten aan uitstraling, precisie en een verzorgde oplevering. Of het nu gaat om een woning, appartement of renovatieproject: elk detail moet kloppen.
+          </p>
+          <p>
+            Wij geloven dat goed afbouwwerk meer is dan alleen netjes opleveren. Het bepaalt de hele sfeer van een ruimte. Daarom werken wij met focus op strakke lijnen, uitgebalanceerde afwerking, goede materialen en een resultaat dat meteen een premium gevoel geeft.
+          </p>
+
+          <div class="quality-grid">
+            <div class="quality-card">
+              <strong>Strakke details</strong>
+              <span>Perfecte aansluitingen, nette afwerking en een rustige, professionele uitstraling in iedere ruimte.</span>
+            </div>
+            <div class="quality-card">
+              <strong>Premium look</strong>
+              <span>Interieurs die niet alleen functioneel zijn, maar ook luxe en verzorgd ogen.</span>
+            </div>
+            <div class="quality-card">
+              <strong>Volledige afbouw</strong>
+              <span>Van basisafwerking tot complete ruimte-upgrades met één duidelijke stijl en uitvoering.</span>
+            </div>
+            <div class="quality-card">
+              <strong>Heldere communicatie</strong>
+              <span>Direct contact, korte lijnen en serieus meedenken over de beste afwerking voor het project.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="diensten">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Diensten</div>
+          <h2>Complete afbouw en renovatie zonder concessies aan uitstraling.</h2>
+          <p>
+            PremiumAfbouw levert werkzaamheden die een ruimte niet alleen afmaken, maar echt naar een hoger niveau tillen. Altijd met focus op afwerking, detail en een hoogwaardige totaalindruk.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-icon">01</div>
+            <h3>Interieurafwerking</h3>
+            <p>Verzorgde afwerking van binnenruimtes met een luxe, rustige en professionele uitstraling.</p>
+            <ul>
+              <li>Strakke wanden en plafonds</li>
+              <li>Nette details en overgangen</li>
+              <li>Afwerking op hoog niveau</li>
+            </ul>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon">02</div>
+            <h3>Renovatie binnenruimtes</h3>
+            <p>Ruimtes vernieuwen met aandacht voor comfort, moderne uitstraling en praktische indeling.</p>
+            <ul>
+              <li>Appartementen en woningen</li>
+              <li>Modernisering van bestaande ruimtes</li>
+              <li>Complete make-over aanpak</li>
+            </ul>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon">03</div>
+            <h3>Vloeren & basisafwerking</h3>
+            <p>Een sterke, strakke basis voor elk interieur met een afwerking die direct verschil maakt.</p>
+            <ul>
+              <li>Nette plaatsing en uitlijning</li>
+              <li>Visueel rustige afwerking</li>
+              <li>Duurzaam en representatief resultaat</li>
+            </ul>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon">04</div>
+            <h3>Schilderwerk</h3>
+            <p>Perfect afgewerkte oppervlakken die een ruimte direct frisser, netter en exclusiever laten ogen.</p>
+            <ul>
+              <li>Muren, plafonds en houtwerk</li>
+              <li>Voorbereiding met precisie</li>
+              <li>Strak eindbeeld zonder rommeligheid</li>
+            </ul>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon">05</div>
+            <h3>Totaalafbouw</h3>
+            <p>Meerdere afbouwonderdelen combineren tot één samenhangend, stijlvol en professioneel geheel.</p>
+            <ul>
+              <li>Coördinatie van afwerkingswerk</li>
+              <li>Eén lijn in look en uitvoering</li>
+              <li>Ruimte klaar voor direct gebruik</li>
+            </ul>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon">06</div>
+            <h3>Premium detailwerk</h3>
+            <p>Voor klanten die waarde hechten aan afwerking die echt gezien en gevoeld wordt.</p>
+            <ul>
+              <li>Nauwkeurige afwerking</li>
+              <li>Verzorgde uitstraling tot in detail</li>
+              <li>Resultaat dat vertrouwen uitstraalt</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="werkwijze">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Werkwijze</div>
+          <h2>Een premium resultaat begint met een strakke aanpak.</h2>
+          <p>
+            Van eerste contact tot oplevering draait het om overzicht, communicatie en een duidelijke uitvoering. Zo weet u altijd waar u aan toe bent en blijft de kwaliteit bewaakt.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="step reveal">
+            <div class="step-number">1</div>
+            <h3>Inventarisatie</h3>
+            <p>We bespreken uw wensen, stijl, afwerkingsniveau en de uitstraling die de ruimte moet krijgen.</p>
+          </div>
+
+          <div class="step reveal">
+            <div class="step-number">2</div>
+            <h3>Planning</h3>
+            <p>Een duidelijke aanpak met focus op logische volgorde, nette uitvoering en controle over details.</p>
+          </div>
+
+          <div class="step reveal">
+            <div class="step-number">3</div>
+            <h3>Uitvoering</h3>
+            <p>Het werk wordt zorgvuldig uitgevoerd met aandacht voor precisie, afwerking en een verzorgde werkhouding.</p>
+          </div>
+
+          <div class="step reveal">
+            <div class="step-number">4</div>
+            <h3>Oplevering</h3>
+            <p>Het eindresultaat moet niet alleen technisch goed zijn, maar ook visueel kloppen en premium aanvoelen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projecten">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Projecten</div>
+          <h2>Afwerking die meteen het verschil laat zien.</h2>
+          <p>
+            Een selectie van gerealiseerde werkzaamheden en interieurprojecten. Klik op een afbeelding om deze groter te bekijken.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+          <div class="portfolio-item reveal" data-image="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/541427693_122214893246090700_5698394807303113830_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_ohc=2Ygn0jOdVF8Q7kNvwE3wdzh&_nc_oc=Adp-Mxlh6GMpEfV9JAPvqAsNl85tZ6-gtFd8RnXq22KUJN_BsOfojVjh3X_qpI8zYSw&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=N4mVPkmJG38ZtFzNziIWtQ&_nc_ss=8&oh=00_AfwtBLIqqi7Fp2K0cOBm1dL3sichuq4Qwitrjq_01mshpA&oe=69C1F531">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/541427693_122214893246090700_5698394807303113830_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_ohc=2Ygn0jOdVF8Q7kNvwE3wdzh&_nc_oc=Adp-Mxlh6GMpEfV9JAPvqAsNl85tZ6-gtFd8RnXq22KUJN_BsOfojVjh3X_qpI8zYSw&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=N4mVPkmJG38ZtFzNziIWtQ&_nc_ss=8&oh=00_AfwtBLIqqi7Fp2K0cOBm1dL3sichuq4Qwitrjq_01mshpA&oe=69C1F531" alt="Project PremiumAfbouw 1" />
+            <div class="portfolio-overlay">
+              <strong>Moderne binnenafwerking</strong>
+              <span>Rustige lijnen en nette afwerking in detail</span>
+            </div>
+          </div>
+
+          <div class="portfolio-item reveal" data-image="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/541736415_122214894566090700_4285812526966356378_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_ohc=i65tHKOqgMcQ7kNvwGZP_pC&_nc_oc=AdquuD-bvXHPD5v-n1owg-M4UpHlEdxxm2Am5HxkOGKPAuKQAMSah-0DVw3Eu7Ui_nw&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=t1NutYWuO5LGXltAYIUgmg&_nc_ss=8&oh=00_AfwaQUwq8iRAnszkdhJAionVWDobHXqwoth-iWblC7QZCQ&oe=69C21348">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/541736415_122214894566090700_4285812526966356378_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_ohc=i65tHKOqgMcQ7kNvwGZP_pC&_nc_oc=AdquuD-bvXHPD5v-n1owg-M4UpHlEdxxm2Am5HxkOGKPAuKQAMSah-0DVw3Eu7Ui_nw&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=t1NutYWuO5LGXltAYIUgmg&_nc_ss=8&oh=00_AfwaQUwq8iRAnszkdhJAionVWDobHXqwoth-iWblC7QZCQ&oe=69C21348" alt="Project PremiumAfbouw 2" />
+            <div class="portfolio-overlay">
+              <strong>Strak detailwerk</strong>
+              <span>Afwerking die luxe en precisie combineert</span>
+            </div>
+          </div>
+
+          <div class="portfolio-item reveal" data-image="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/577658597_122223028820090700_3622026780914245391_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_ohc=t2la2L7LFfcQ7kNvwFT075M&_nc_oc=AdpbJeGck6lRvXUnD5t7DvujHieJi4dJ3RGeuGaQdKCUgAOj0YMh_hWc-7GdE4Jgx-c&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=rRhsmBxlcCb9xfBSQPYMlg&_nc_ss=8&oh=00_AfxudnM_gTvJEFYxV4DHS6lUg4X_dajq99FrdCueFkqt5A&oe=69C1F89F">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/577658597_122223028820090700_3622026780914245391_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_ohc=t2la2L7LFfcQ7kNvwFT075M&_nc_oc=AdpbJeGck6lRvXUnD5t7DvujHieJi4dJ3RGeuGaQdKCUgAOj0YMh_hWc-7GdE4Jgx-c&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=rRhsmBxlcCb9xfBSQPYMlg&_nc_ss=8&oh=00_AfxudnM_gTvJEFYxV4DHS6lUg4X_dajq99FrdCueFkqt5A&oe=69C1F89F" alt="Project PremiumAfbouw 3" />
+            <div class="portfolio-overlay">
+              <strong>Premium renovatie</strong>
+              <span>Modern, verzorgd en klaar voor gebruik</span>
+            </div>
+          </div>
+
+          <div class="portfolio-item reveal" data-image="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/615537745_122230303502090700_551352173842759759_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_ohc=9LpYBteTOugQ7kNvwHNRIi0&_nc_oc=AdqhWFsDzDX7eQouPHO2ugjIVdKCBvJ9l6oXrOjsC33wCgSIYSDJhOvM_HTAhZVTQz0&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=rWMMf1RDIDhNi0LFN2oitA&_nc_ss=8&oh=00_AfwsEhxjF-mUXGFcFoNWYUL1vTj3vySWRjQkN8RF04U38Q&oe=69C218B1">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/615537745_122230303502090700_551352173842759759_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_ohc=9LpYBteTOugQ7kNvwHNRIi0&_nc_oc=AdqhWFsDzDX7eQouPHO2ugjIVdKCBvJ9l6oXrOjsC33wCgSIYSDJhOvM_HTAhZVTQz0&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=rWMMf1RDIDhNi0LFN2oitA&_nc_ss=8&oh=00_AfwsEhxjF-mUXGFcFoNWYUL1vTj3vySWRjQkN8RF04U38Q&oe=69C218B1" alt="Project PremiumAfbouw 4" />
+            <div class="portfolio-overlay">
+              <strong>Stijlvolle ruimteafwerking</strong>
+              <span>Balans tussen luxe uitstraling en functionaliteit</span>
+            </div>
+          </div>
+
+          <div class="portfolio-item reveal" data-image="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/616147246_122230303742090700_5848605224262798815_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_ohc=ydP-ItQD4wwQ7kNvwFAiH4o&_nc_oc=AdoeBbo08YSgIIYOdawIfpUpzfu-9ES313EaA8gG6XiruufcUlnc63-bWKrwnJq8xZU&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=2Ilzkrq3g0sooiI_q0IJ4g&_nc_ss=8&oh=00_AfxinLOyYeIJYkPRFw1sy269Lazz-SkhFzRXpQ62APXNWQ&oe=69C21973">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/616147246_122230303742090700_5848605224262798815_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_ohc=ydP-ItQD4wwQ7kNvwFAiH4o&_nc_oc=AdoeBbo08YSgIIYOdawIfpUpzfu-9ES313EaA8gG6XiruufcUlnc63-bWKrwnJq8xZU&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=2Ilzkrq3g0sooiI_q0IJ4g&_nc_ss=8&oh=00_AfxinLOyYeIJYkPRFw1sy269Lazz-SkhFzRXpQ62APXNWQ&oe=69C21973" alt="Project PremiumAfbouw 5" />
+            <div class="portfolio-overlay">
+              <strong>Luxe interieurlook</strong>
+              <span>Hoogwaardige afwerking met premium sfeer</span>
+            </div>
+          </div>
+
+          <div class="portfolio-item reveal" data-image="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/557763414_122219349254090700_3391692238855913412_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=100&ccb=1-7&_nc_sid=7b2446&_nc_ohc=Vg_24q3Fx_gQ7kNvwErmrQ3&_nc_oc=AdohTjz8REvIkWEE2fesXpFDu4LXKTKRZLqqJtWQQjgVYHJd77FqqsFiJMVqJnpUK5I&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=uHOLRIPS5v7GBh_hBX4qbg&_nc_ss=8&oh=00_AfwtR1UQcg6_59IpYJDOd6FbtsMHhVA86G_KAUW0qYuW_g&oe=69C2205D">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/557763414_122219349254090700_3391692238855913412_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=100&ccb=1-7&_nc_sid=7b2446&_nc_ohc=Vg_24q3Fx_gQ7kNvwErmrQ3&_nc_oc=AdohTjz8REvIkWEE2fesXpFDu4LXKTKRZLqqJtWQQjgVYHJd77FqqsFiJMVqJnpUK5I&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=uHOLRIPS5v7GBh_hBX4qbg&_nc_ss=8&oh=00_AfwtR1UQcg6_59IpYJDOd6FbtsMHhVA86G_KAUW0qYuW_g&oe=69C2205D" alt="Project PremiumAfbouw 6" />
+            <div class="portfolio-overlay">
+              <strong>Verzorgde totaalafwerking</strong>
+              <span>Een eindbeeld dat rust, klasse en kwaliteit geeft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <div class="eyebrow">Waarom PremiumAfbouw</div>
+            <h2 style="margin-bottom:16px;">Voor klanten die afwerking serieus nemen.</h2>
+            <p>
+              Een interieur voelt pas echt goed wanneer de afwerking klopt. PremiumAfbouw richt zich op ruimtes die niet alleen netjes moeten zijn, maar ook stijl, rust en kwaliteit moeten uitstralen. Daarom ligt de focus altijd op detail, uitstraling en een verzorgde totaalindruk.
+            </p>
+
+            <div class="why-points">
+              <div class="why-point">
+                <strong>Premium uitstraling</strong>
+                <span>Afwerking die direct een hoogwaardige indruk geeft zodra u de ruimte binnenkomt.</span>
+              </div>
+              <div class="why-point">
+                <strong>Oog voor detail</strong>
+                <span>Kleine details maken het verschil tussen gewoon netjes en echt professioneel.</span>
+              </div>
+              <div class="why-point">
+                <strong>Nette oplevering</strong>
+                <span>Werk dat verzorgd wordt uitgevoerd en visueel klopt in het totaalbeeld.</span>
+              </div>
+              <div class="why-point">
+                <strong>Direct bereikbaar</strong>
+                <span>Korte lijnen via telefoon, WhatsApp en e-mail voor snelle communicatie.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card reveal">
+            <div class="eyebrow">Contact</div>
+            <h3>Vraag uw project of offerte direct aan</h3>
+            <p style="margin-top:12px;">
+              Heeft u plannen voor afbouw, renovatie of interieurafwerking? Neem contact op en bespreek uw wensen rechtstreeks met PremiumAfbouw.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <div class="contact-icon">☎</div>
+                <div>
+                  <strong>Telefoon</strong>
+                  <a href="tel:+31619144413">+31 6 19144413</a>
+                </div>
+              </li>
+
+              <li>
+                <div class="contact-icon">✆</div>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <a href="https://wa.me/31619144413" target="_blank" rel="noopener">Stuur direct een bericht</a>
+                </div>
+              </li>
+
+              <li>
+                <div class="contact-icon">✉</div>
+                <div>
+                  <strong>E-mail</strong>
+                  <a href="mailto:remont.fach@gmail.com">remont.fach@gmail.com</a>
+                </div>
+              </li>
+
+              <li>
+                <div class="contact-icon">⌂</div>
+                <div>
+                  <strong>Adres</strong>
+                  <span>Hondsdraf 18, Hoogvliet, Netherlands</span>
+                </div>
+              </li>
+            </ul>
+
+            <div style="display:flex; flex-wrap:wrap; gap:12px;">
+              <a class="btn btn-primary" href="https://wa.me/31619144413" target="_blank" rel="noopener">Start via WhatsApp</a>
+              <a class="btn btn-secondary" href="mailto:remont.fach@gmail.com">Stuur e-mail</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-band reveal">
+          <div>
+            <h3>Klaar om uw interieur of renovatieproject een premium afwerking te geven?</h3>
+            <p style="margin-top:10px; max-width:760px;">
+              PremiumAfbouw helpt u met een uitstraling die direct vertrouwen, klasse en kwaliteit laat zien. Neem contact op en laat uw project professioneel afwerken zonder concessies aan detail.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="tel:+31619144413">Bel nu: +31 6 19144413</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 PremiumAfbouw. Alle rechten voorbehouden.</p>
+      <p>Afbouw • Renovatie • Interieurafwerking • Hoogvliet & omgeving</p>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <a class="floating-btn floating-wa" href="https://wa.me/31619144413" target="_blank" rel="noopener" aria-label="WhatsApp">
+      ✆
+    </a>
+    <a class="floating-btn floating-mail" href="mailto:remont.fach@gmail.com" aria-label="E-mail">
+      ✉
+    </a>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Sluiten">×</button>
+      <img id="lightboxImage" src="" alt="Vergrote projectfoto" />
+    </div>
+  </div>
+
+  <script>
+    const header = document.getElementById('header');
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('nav');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 12) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+
+    document.querySelectorAll('.nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+      });
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    document.querySelectorAll('.portfolio-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const src = item.getAttribute('data-image');
+        lightboxImage.src = src;
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function closeLightbox(){
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+      setTimeout(() => {
+        lightboxImage.src = '';
+      }, 180);
+    }
+
+    lightboxClose.addEventListener('click', closeLightbox);
+
+    lightbox.addEventListener('click', (e) => {
+      if(e.target === lightbox){
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if(e.key === 'Escape'){
+        closeLightbox();
+      }
+    });
+  </script>
+</body>
+</html>
